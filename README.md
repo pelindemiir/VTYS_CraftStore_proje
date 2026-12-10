@@ -1,33 +1,27 @@
-# VTYS_CraftStore_proje
 
-Bu proje, **BMT311 – Veritabanı ve Yönetim Sistemleri** dersi kapsamında geliştirilmiş,
-el yapımı ürün satan satıcılar için tasarlanmış bir **Craft Store (mini e-ticaret)** sistemidir.
+# CraftStore – Mini E-Ticaret Sistemi
 
-Proje; veritabanı tasarımı, SQL scriptleri, trigger ve stored procedure kullanımı ile
-Java tabanlı bir masaüstü uygulamasını birlikte içermektedir.
+Bu proje, Gazi Üniversitesi Bilgisayar Mühendisliği
+**BMT311 – Veritabanı ve Yönetim Sistemleri** dersi
+kapsamında ekip çalışmasıyla geliştirilmiştir.
 
----
+El yapımı ürünlerin satışına yönelik tasarlanan sistem,
+Java tabanlı bir masaüstü uygulaması ile PostgreSQL
+veritabanını bir araya getirmektedir.
 
-##  Projenin Amacı
+## Proje Özellikleri
 
-- El yapımı ürün satan **satıcıların (vendor)** ürünlerini yönetebilmesi  
-- **Müşterilerin** sipariş oluşturabilmesi  
-- Sipariş sonrası **stokların otomatik güncellenmesi**  
-- Satışlara yönelik **raporların** alınabilmesi  
-- Veritabanı üzerinde **trigger** ve **procedure** kullanımının gösterilmesi  
+- Satıcıların ürünlerini yönetebilmesi
+- Müşterilerin sipariş oluşturabilmesi
+- Sipariş sonrası stokların otomatik güncellenmesi
+- Satış raporlarının oluşturulması
+- Veritabanında trigger ve stored procedure kullanımı
 
----
+## Kullanılan Teknolojiler
 
-##  Kullanılan Teknolojiler
-
-- **Java (Swing)** – Masaüstü arayüz
+- **Java Swing** – Masaüstü uygulama geliştirme
 - **PostgreSQL** – Veritabanı
 - **pgAdmin 4** – Veritabanı yönetimi
-- **SQL / PLpgSQL** – Trigger ve stored procedure
+- **SQL / PL/pgSQL** – Veritabanı işlemleri
 - **Maven** – Proje ve bağımlılık yönetimi
 - **Git & GitHub** – Versiyon kontrolü
-
----
-
-
-
